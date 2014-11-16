@@ -1,6 +1,15 @@
-Welcome to the biz.dfch.PS.System.Utilities wiki!
+# DESCRIPTION
 
-FUNCTIONS
+This Microsoft PowerShell module contains Cmdlets to perform various actions and utilties/convenience functions such as string conversion and formatting.
+
+You can also download this module via [NuGet](http://nuget.org) with [Install-Package biz.dfch.PS.System.Utilities](https://www.nuget.org/packages/biz.dfch.PS.System.Utilities/).
+
+All Cmdlets are now digitally signed.
+
+
+# FUNCTIONS
+
+In the "Pages" section you will find a list of all Cmdlets in this module (updated automatically). Below you see only a selection of Cmdlets (must be built manually).
 
 [[ConvertFrom-CmdletHelp]] Extracts inline help from Cmdlet and converts it to 'markdown' format
 
