@@ -154,7 +154,7 @@ EXAMPLE7
         + CategoryInfo          : NotSpecified: (:) [], MethodInvocationException
         + FullyQualifiedErrorId : FormatException
     
-    PS C:\data\NuGetDestination> $r
+    $r
     This is an encoded string.
     This is an another encoded string.
     
