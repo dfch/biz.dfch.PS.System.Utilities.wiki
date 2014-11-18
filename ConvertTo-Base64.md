@@ -5,7 +5,7 @@ NAME
     
 SYNOPSIS
 
-    Encodes a BASE64 encoded string.
+    Encodes a string to a BASE64 encoded string.
     
 SYNTAX
 
@@ -14,7 +14,7 @@ SYNTAX
     
 DESCRIPTION
 
-    Encodes a BASE64 encoded string.
+    Encodes a string to a BASE64 encoded string.
     
     Input can be either a positional or named parameters of type string or an 
     array of strings. The Cmdlet accepts pipeline input.
