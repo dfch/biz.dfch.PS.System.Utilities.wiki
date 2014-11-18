@@ -16,3 +16,5 @@ In the "Pages" section you will find a list of all Cmdlets in this module (updat
 [[Expand-CompressedItem]] Expands a compressed archive or container
 
 [[ConvertFrom-Base64]] Decodes a BASE64 encoded string
+
+[[ConvertTo-Base64]] Encodes a string to a BASE64 encoded string
