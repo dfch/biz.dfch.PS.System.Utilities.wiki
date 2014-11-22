@@ -18,3 +18,5 @@ In the "Pages" section you will find a list of all Cmdlets in this module (updat
 [[ConvertFrom-Base64]] Decodes a BASE64 encoded string
 
 [[ConvertTo-Base64]] Encodes a string to a BASE64 encoded string
+
+[[Format-IpAddress]] Formats an IPv4 address to either RFC format or string with leading zeros, optional with validation.
