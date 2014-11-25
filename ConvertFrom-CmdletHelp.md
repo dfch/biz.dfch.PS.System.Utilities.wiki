@@ -11,6 +11,9 @@ SYNTAX
 
     ConvertFrom-CmdletHelp [-InputObject] <Object> [-As <String>] [-Path <String>] [-WhatIf] [-Confirm] [<CommonParameters>]
     
+    ConvertFrom-CmdletHelp -ModuleName <Object> [-As <String>] [-Path <String>] [-ExcludeDefaultCommandPrefix] [-WhatIf] [-Confirm] 
+    [<CommonParameters>]
+    
     
 DESCRIPTION
 
@@ -30,6 +33,14 @@ PARAMETERS
         Accept pipeline input?       true (ByValue)
         Accept wildcard characters?  false
         
+    -ModuleName <Object>
+        
+        Required?                    true
+        Position?                    named
+        Default value                
+        Accept pipeline input?       false
+        Accept wildcard characters?  false
+        
     -As <String>
         
         Required?                    false
@@ -43,6 +54,14 @@ PARAMETERS
         Required?                    false
         Position?                    named
         Default value                $PWD
+        Accept pipeline input?       false
+        Accept wildcard characters?  false
+        
+    -ExcludeDefaultCommandPrefix [<SwitchParameter>]
+        
+        Required?                    false
+        Position?                    named
+        Default value                True
         Accept pipeline input?       false
         Accept wildcard characters?  false
         
