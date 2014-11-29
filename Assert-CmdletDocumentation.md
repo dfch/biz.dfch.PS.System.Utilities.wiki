@@ -102,10 +102,13 @@ NOTES
 EXAMPLE1
 
     
-    C:\PS>Get-Command | Test-CmdletDocumentation | Assert-CmdletDocumentation -Path C:\assertions
+    C:\PS>"Get-Command" | Test-CmdletDocumentation | Assert-CmdletDocumentation -Path C:\assertions
     
     
-    Performs all tests on the Cmdlet "Get-Command".
+    Performs all tests on the Cmdlet "Get-Command". The Cmdlet looks in the 
+    specified path for the assertion file.
+    You can generate the assertion file by saving the output from "Test-CmdletDocumentation" 
+    to a file with the ".assert" extension.
     
     
     

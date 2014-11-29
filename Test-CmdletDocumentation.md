@@ -137,7 +137,7 @@ PARAMETERS
         
         Required?                    false
         Position?                    named
-        Default value                0
+        Default value                False
         Accept pipeline input?       false
         Accept wildcard characters?  false
         
