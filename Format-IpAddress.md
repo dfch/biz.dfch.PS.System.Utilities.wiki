@@ -71,7 +71,10 @@ ALIASES
 
 REMARKS
 
-    None
+    Get-Help cannot find the Help files for this cmdlet on this computer. It is displaying only partial help.
+        -- To download and install Help files for the module that includes this cmdlet, use Update-Help.
+        -- To view the Help topic for this cmdlet online, type: "Get-Help Format-IPAddress -Online" or 
+           go to http://dfch.biz/PS/System/Utilities/Format-IPAddress/.
 
 
 
