@@ -3,21 +3,32 @@ NAME
 
     ConvertFrom-UrlEncoded
     
+SYNOPSIS
+
+    Decodes a UrlEncoded string.
+    
 SYNTAX
 
-    ConvertFrom-UrlEncoded [[-InputObject] <string>]  [<CommonParameters>]
+    ConvertFrom-UrlEncoded [-InputObject] <Object> [<CommonParameters>]
     
     
+DESCRIPTION
+
+    Decodes a UrlEncoded string.
+    
+    Input can be either a positional or named parameters of type string or an 
+    array of strings. The Cmdlet accepts pipeline input.
+    
+
 PARAMETERS
 
-    -InputObject <string>
+    -InputObject <Object>
         
-        Required?                    false
-        Position?                    0
-        Accept pipeline input?       true (ByValue, ByPropertyName)
-        Parameter set name           (All)
-        Aliases                      None
-        Dynamic?                     false
+        Required?                    true
+        Position?                    1
+        Default value                
+        Accept pipeline input?       true (ByValue)
+        Accept wildcard characters?  false
         
     <CommonParameters>
         This cmdlet supports the common parameters: Verbose, Debug,
@@ -25,28 +36,134 @@ PARAMETERS
         OutBuffer and OutVariable. For more information, see 
         about_CommonParameters (http://go.microsoft.com/fwlink/?LinkID=113216). 
     
-    
 INPUTS
 
-    System.String
-    
     
 OUTPUTS
 
     System.String
+        
     
     
-ALIASES
-
-    None
     
+NOTES
 
-REMARKS
+    
+    
+        See module manifest for required software versions and dependencies at: 
+        http://dfch.biz/biz/dfch/PS/System/Utilities/biz.dfch.PS.System.Utilities.psd1/
+    
+EXAMPLE1
 
-    Get-Help cannot find the Help files for this cmdlet on this computer. It is displaying only partial help.
-        -- To download and install Help files for the module that includes this cmdlet, use Update-Help.
-        -- To view the Help topic for this cmdlet online, type: "Get-Help ConvertFrom-UrlEncoded -Online" or 
-           go to http://dfch.biz/biz/dfch/PS/System/Utilities/ConvertFrom-UrlEncoded/.
+    
+    C:\PS>ConvertFrom-UrlEncoded 'http%3a%2f%2fwww.d-fens.ch'
+    
+    
+    http://www.d-fens.ch
+    
+    Encoded string is passed as a positional parameter to the Cmdlet.
+    
+    
+    
+    
+    
+EXAMPLE2
+
+    
+    C:\PS>ConvertFrom-UrlEncoded -InputObject 'http%3a%2f%2fwww.d-fens.ch'
+    
+    
+    http://www.d-fens.ch
+    
+    Encoded string is passed as a named parameter to the Cmdlet.
+    
+    
+    
+    
+    
+EXAMPLE3
+
+    
+    C:\PS>ConvertFrom-UrlEncoded -InputObject 'http%3a%2f%2fwww.d-fens.ch', 'http%3a%2f%2fwww.dfch.biz%2f'
+    
+    
+    http://www.d-fens.ch
+    http://www.dfch.biz/
+    
+    Encoded strings are passed as an implicit array to the Cmdlet.
+    
+    
+    
+    
+    
+EXAMPLE4
+
+    
+    C:\PS>ConvertFrom-UrlEncoded -InputObject @("http%3a%2f%2fwww.d-fens.ch", "http%3a%2f%2fwww.dfch.biz%2f")
+    
+    
+    http://www.d-fens.ch
+    http://www.dfch.biz/
+    
+    Encoded strings are passed as an explicit array to the Cmdlet.
+    
+    
+    
+    
+    
+EXAMPLE5
+
+    
+    C:\PS>@("http%3a%2f%2fwww.d-fens.ch", "http%3a%2f%2fwww.dfch.biz%2f") | ConvertFrom-UrlEncoded
+    
+    
+    http://www.d-fens.ch
+    http://www.dfch.biz/
+    
+    Encoded strings are piped as an explicit array to the Cmdlet.
+    
+    
+    
+    
+    
+EXAMPLE6
+
+    
+    C:\PS>"http%3a%2f%2fwww.dfch.biz%2f" | ConvertFrom-UrlEncoded
+    
+    
+    http://www.dfch.biz/
+    
+    Encoded string is piped to the Cmdlet.
+    
+    
+    
+    
+    
+EXAMPLE7
+
+    
+    C:\PS>$r = @("http%3a%2f%2fwww.d-fens.ch", 0, "http%3a%2f%2fwww.dfch.biz%2f") | ConvertFrom-UrlEncoded
+    
+    
+    $r
+    http://www.d-fens.ch
+    0
+
+    http://www.dfch.biz/
+    
+    In case one of the passed strings is not a UrlEncoded encoded string, the  
+    plain string is returned. The pipeline will continue to execute and all  
+    strings are returned.
+    
+    
+    
+    
+    
+    
+RELATED LINKS
+
+    Online Version: http://dfch.biz/biz/dfch/PS/System/Utilities/ConvertFrom-UrlEncoded/ 
 
 
 
