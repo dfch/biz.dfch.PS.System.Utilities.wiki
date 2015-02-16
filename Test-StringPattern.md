@@ -9,8 +9,7 @@ SYNTAX
     
     Test-StringPattern [-InputObject] <Object> [-Urn] [-Extract]  [<CommonParameters>]
     
-    Test-StringPattern [-InputObject] <Object> [-Type <string> {guid | urn | hp | hp4345 | hp3027 | lx544 | scan}] [-Extract]  
-    [<CommonParameters>]
+    Test-StringPattern [-InputObject] <Object> [-Type <string> {guid | urn | hp | hp4345 | hp3027 | lx544 | scan}] [-Extract]  [<CommonParameters>]
     
     
 PARAMETERS

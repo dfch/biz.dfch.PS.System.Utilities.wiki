@@ -5,8 +5,8 @@ NAME
     
 SYNTAX
 
-    Set-SslSecurityPolicy [[-TrustAllCertificates]] [[-CheckCertificateRevocationList]] [[-ServerCertificateValidationCallback]] [-WhatIf] 
-    [-Confirm]  [<CommonParameters>]
+    Set-SslSecurityPolicy [[-TrustAllCertificates]] [[-CheckCertificateRevocationList]] [[-ServerCertificateValidationCallback]] [-WhatIf] [-Confirm]  
+    [<CommonParameters>]
     
     
 PARAMETERS

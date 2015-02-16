@@ -9,11 +9,11 @@ SYNOPSIS
     
 SYNTAX
 
-    New-CustomErrorRecord [[-ExceptionString] <String>] [[-idError] <String>] [[-ErrorCategory] {NotSpecified | OpenError | CloseError | 
-    DeviceError | DeadlockDetected | InvalidArgument | InvalidData | InvalidOperation | InvalidResult | InvalidType | MetadataError | 
-    NotImplemented | NotInstalled | ObjectNotFound | OperationStopped | OperationTimeout | SyntaxError | ParserError | PermissionDenied | 
-    ResourceBusy | ResourceExists | ResourceUnavailable | ReadError | WriteError | FromStdErr | SecurityError | ProtocolError | ConnectionError 
-    | AuthenticationError | LimitsExceeded | QuotaExceeded | NotEnabled}] [[-TargetObject] <PSObject>] [<CommonParameters>]
+    New-CustomErrorRecord [[-ExceptionString] <String>] [[-idError] <String>] [[-ErrorCategory] {NotSpecified | OpenError | CloseError | DeviceError | 
+    DeadlockDetected | InvalidArgument | InvalidData | InvalidOperation | InvalidResult | InvalidType | MetadataError | NotImplemented | NotInstalled | 
+    ObjectNotFound | OperationStopped | OperationTimeout | SyntaxError | ParserError | PermissionDenied | ResourceBusy | ResourceExists | ResourceUnavailable 
+    | ReadError | WriteError | FromStdErr | SecurityError | ProtocolError | ConnectionError | AuthenticationError | LimitsExceeded | QuotaExceeded | 
+    NotEnabled}] [[-TargetObject] <PSObject>] [<CommonParameters>]
     
     
 DESCRIPTION
@@ -42,8 +42,8 @@ PARAMETERS
         Accept wildcard characters?  false
         
     -ErrorCategory
-        A number of milliseconds the Cmdlet should try to acquire the resource before giving up. By default this value is -1, which describes 
-        an infinite timeout.
+        A number of milliseconds the Cmdlet should try to acquire the resource before giving up. By default this value is -1, which describes an infinite 
+        timeout.
         
         Required?                    false
         Position?                    3
@@ -52,8 +52,8 @@ PARAMETERS
         Accept wildcard characters?  false
         
     -TargetObject <PSObject>
-        An optional count of times the semaphore should have initialls free (thus initially reserving a number of instances). By default all 
-        instances are "free" and thus not reserved.
+        An optional count of times the semaphore should have initialls free (thus initially reserving a number of instances). By default all instances are 
+        "free" and thus not reserved.
         
         Required?                    false
         Position?                    4

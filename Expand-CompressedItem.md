@@ -5,8 +5,7 @@ NAME
     
 SYNTAX
 
-    Expand-CompressedItem [-InputObject] <Object> [[-Path] <DirectoryInfo>] [-Format <string> {default | ZIP}] [-WhatIf] [-Confirm]  
-    [<CommonParameters>]
+    Expand-CompressedItem [-InputObject] <Object> [[-Path] <DirectoryInfo>] [-Format <string> {default | ZIP}] [-WhatIf] [-Confirm]  [<CommonParameters>]
     
     
 PARAMETERS

@@ -9,8 +9,7 @@ SYNOPSIS
     
 SYNTAX
 
-    Assert-CmdletDocumentation -InputObject <Object> [[-Path] <Object>] [-Suffix <String>] [-As <String>] [-WhatIf] [-Confirm] 
-    [<CommonParameters>]
+    Assert-CmdletDocumentation -InputObject <Object> [[-Path] <Object>] [-Suffix <String>] [-As <String>] [-WhatIf] [-Confirm] [<CommonParameters>]
     
     
 DESCRIPTION

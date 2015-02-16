@@ -11,8 +11,7 @@ SYNTAX
 
     ConvertFrom-CmdletHelp [-InputObject] <Object> [-As <String>] [-Path <String>] [-WhatIf] [-Confirm] [<CommonParameters>]
     
-    ConvertFrom-CmdletHelp -ModuleName <Object> [-As <String>] [-Path <String>] [-ExcludeDefaultCommandPrefix] [-WhatIf] [-Confirm] 
-    [<CommonParameters>]
+    ConvertFrom-CmdletHelp -ModuleName <Object> [-As <String>] [-Path <String>] [-ExcludeDefaultCommandPrefix] [-WhatIf] [-Confirm] [<CommonParameters>]
     
     
 DESCRIPTION
@@ -97,8 +96,7 @@ NOTES
 
     
     
-        See module manifest for required software versions and dependencies at: 
-        http://dfch.biz/biz/dfch/PS/System/Utilities/biz.dfch.PS.System.Utilities.psd1/
+        See module manifest for required software versions and dependencies at: http://dfch.biz/biz/dfch/PS/System/Utilities/biz.dfch.PS.System.Utilities.psd1/
     
 EXAMPLE1
 

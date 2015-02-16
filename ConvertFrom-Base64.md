@@ -50,8 +50,7 @@ NOTES
 
     
     
-        See module manifest for required software versions and dependencies at: 
-        http://dfch.biz/biz/dfch/PS/System/Utilities/biz.dfch.PS.System.Utilities.psd1/
+        See module manifest for required software versions and dependencies at: http://dfch.biz/biz/dfch/PS/System/Utilities/biz.dfch.PS.System.Utilities.psd1/
     
 EXAMPLE1
 

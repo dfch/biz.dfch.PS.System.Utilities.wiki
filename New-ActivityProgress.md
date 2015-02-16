@@ -5,8 +5,8 @@ NAME
     
 SYNTAX
 
-    New-ActivityProgress [[-Activity] <string>] [[-Status] <string>] [[-CurrentOperation] <string>] [[-CurrentItem] <long>] [[-MaxItems] 
-    <long>] [-ParentID <int>] [-Begin <datetime>] [-ShowTimeRemaining] [-Show] [-AutoRemove]  [<CommonParameters>]
+    New-ActivityProgress [[-Activity] <string>] [[-Status] <string>] [[-CurrentOperation] <string>] [[-CurrentItem] <long>] [[-MaxItems] <long>] [-ParentID 
+    <int>] [-Begin <datetime>] [-ShowTimeRemaining] [-Show] [-AutoRemove]  [<CommonParameters>]
     
     
 PARAMETERS

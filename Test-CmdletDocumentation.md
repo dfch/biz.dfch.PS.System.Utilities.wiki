@@ -9,12 +9,12 @@ SYNOPSIS
     
 SYNTAX
 
-    Test-CmdletDocumentation [-InputObject] <Object> [-All] [-ExamplesMinimum <Int32>] [-ParametersExclude <String[]>] [-As <String>] [-WhatIf] 
-    [-Confirm] [<CommonParameters>]
+    Test-CmdletDocumentation [-InputObject] <Object> [-All] [-ExamplesMinimum <Int32>] [-ParametersExclude <String[]>] [-As <String>] [-WhatIf] [-Confirm] 
+    [<CommonParameters>]
     
-    Test-CmdletDocumentation [-InputObject] <Object> [-Synopsis] [-Description] [-Link] [-Notes] [-Inputs] [-Outputs] [-HelpUri] 
-    [-SupportsShouldProcess] [-DefaultParameterSetName] [-Examples] [-ExamplesMinimum <Int32>] [-Parameters] [-ParametersExclude <String[]>] 
-    [-Functionality] [-As <String>] [-WhatIf] [-Confirm] [<CommonParameters>]
+    Test-CmdletDocumentation [-InputObject] <Object> [-Synopsis] [-Description] [-Link] [-Notes] [-Inputs] [-Outputs] [-HelpUri] [-SupportsShouldProcess] 
+    [-DefaultParameterSetName] [-Examples] [-ExamplesMinimum <Int32>] [-Parameters] [-ParametersExclude <String[]>] [-Functionality] [-As <String>] [-WhatIf] 
+    [-Confirm] [<CommonParameters>]
     
     
 DESCRIPTION

@@ -5,8 +5,8 @@ NAME
     
 SYNTAX
 
-    Set-ActivityProgress [[-Activity] <string>] [[-Status] <string>] [[-CurrentOperation] <string>] [[-CurrentItem] <long>] [[-MaxItems] 
-    <long>] [-ShowTimeRemaining]  [<CommonParameters>]
+    Set-ActivityProgress [[-Activity] <string>] [[-Status] <string>] [[-CurrentOperation] <string>] [[-CurrentItem] <long>] [[-MaxItems] <long>] 
+    [-ShowTimeRemaining]  [<CommonParameters>]
     
     
 PARAMETERS
