@@ -19,7 +19,9 @@ DESCRIPTION
     
     Multiple numbers can be piped to the Cmdlet. Numbers must be in international 
     format (only numbers, no leading zero, '+', space or '-').
-    Currently 'Clickatell' is the only supported provider.
+    
+    Currently 'Clickatell' is the only supported provider. Messages are sent via 
+    the REST API (https://www.clickatell.com/help/apidocs/).
     
 
 PARAMETERS
@@ -34,7 +36,8 @@ PARAMETERS
         Accept wildcard characters?  false
         
     -Message <String>
-        Specfies the message
+        Specfies the message to send. This can be larger than 160 characters and 
+        will be automatically concatenated (depending on MaxParts parameter).
         
         Required?                    true
         Position?                    2
@@ -43,7 +46,7 @@ PARAMETERS
         Accept wildcard characters?  false
         
     -Credential <Object>
-        Specifies the authenticatio token, can be either a plain string or a PSCredential object
+        Specifies the authentication token, can be either a plain string or a PSCredential object
         
         Required?                    true
         Position?                    named
@@ -52,7 +55,8 @@ PARAMETERS
         Accept wildcard characters?  false
         
     -MaxCredits <Int32>
-        Specify the maximum credits to spend on the message
+        Specify the maximum credits to spend on the message,
+        this setting might have no effect when overriden in provider's API definition
         
         Required?                    false
         Position?                    named
@@ -61,7 +65,8 @@ PARAMETERS
         Accept wildcard characters?  false
         
     -MaxParts <Int32>
-        Specifies the maximum parts of the message (if longer than 160 chars)
+        Specifies the maximum parts of the message (if longer than 160 chars),
+        this setting might have no effect when overriden in provider's API definition
         
         Required?                    false
         Position?                    named
@@ -102,9 +107,22 @@ PARAMETERS
     
 INPUTS
 
+    You can pipe an array of telephone numbers (as String objects) to the Cmdlet.
+        
+    
+    
     
 OUTPUTS
 
+    The Cmdlet returns a hashtable per recipient containing the following keys:
+    accepted       True|False depending on result of operation
+    apiMessageId   message id of SMS sent
+    to             recipient of message
+    code           error code if sending failed
+    description    error description if sending message failed
+        
+    
+    
     
 NOTES
 
@@ -116,7 +134,7 @@ NOTES
 EXAMPLE1
 
     
-    C:\PS>Send-ShortMessage 41995551234 'hello, world!' e2c479178dd741aabe4d05c25db9b9b3
+    C:\PS>Send-ShortMessage 27999112345 'hello, world!' e2c479178dd741aabe4d05c25db9b9b3
     
     
     Name                           Value
@@ -124,9 +142,9 @@ EXAMPLE1
 
     apiMessageId                   2249157aa12e410398ce8e72f6108a36
     accepted                       True
-    to                             41995551234
+    to                             27999112345
     
-    Send an SMS to '41995551234' (Switzerland) with the message text 'hello, world!' 
+    Send an SMS to '27999112345' (Clickatell test range) with the message text 'hello, world!' 
     and the authentication token 'e2c479178dd741aabe4d05c25db9b9b3'.
     
     === HTTP REQUEST ===
@@ -139,7 +157,7 @@ EXAMPLE1
     Host: api.clickatell.com
     Content-Length: 46
     
-    {"text":"'hello, world!","to":["41995551234"]}
+    {"text":"'hello, world!","to":["27999112345"]}
     
     === HTTP RESPONSE ===
 
@@ -149,7 +167,7 @@ EXAMPLE1
     Content-Length: 109
     Content-Type: application/json
     
-    {"data":{"message":[{"accepted":true,"to":"41995551234","apiMessageId":"2249157aa12e410398ce8e72f6108a36"}]}}
+    {"data":{"message":[{"accepted":true,"to":"27999112345","apiMessageId":"2249157aa12e410398ce8e72f6108a36"}]}}
     
     
     
@@ -158,10 +176,10 @@ EXAMPLE1
 EXAMPLE2
 
     
-    C:\PS>'41995551234',41995551235' | Send-ShortMessage -Message 'hello, world!' e2c479178dd741aabe4d05c25db9b9b3
+    C:\PS>'27999112345',27999112346' | Send-ShortMessage -Message 'hello, world!' e2c479178dd741aabe4d05c25db9b9b3
     
     
-    Send an SMS to '41995551234' and '41995551235' with the message text 'hello, world!' 
+    Send an SMS to '27999112345' and '27999112346' with the message text 'hello, world!' 
     and the authentication token 'e2c479178dd741aabe4d05c25db9b9b3'.
     
     
@@ -178,7 +196,7 @@ EXAMPLE3
     ----                           -----
 
     apiMessageId                   
-    accepted                       True
+    accepted                       False
     to                             333
     code                           105
     description                    Invalid Destination Address
