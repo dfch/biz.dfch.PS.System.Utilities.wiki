@@ -22,3 +22,5 @@ In the "Pages" section you will find a list of all Cmdlets in this module (updat
 [[Format-IpAddress]] Formats an IPv4 address to either RFC format or string with leading zeros, optional with validation.
 
 [[Send-ShortMessage]] Sends a short message (SMS) to a Short Message Provider
+
+[[Merge-Hashtable]] Merges two hashtables and creates a resulting hashtable from both sources
